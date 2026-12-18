@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Register</title>
+        <link rel="stylesheet" href="./css/reset.css" />
+        <link rel="stylesheet" href="./css/style.css" />
+    </head>
+    <body>
+        <form action="" class="form">
+            <h1 class="form-heading">Register</h1>
+            <div class="form-group">
+                <label for="display-name" class="form-label"
+                    >Display Name</label
+                >
+                <input
+                    class="form-input"
+                    type="text"
+                    id="display-name"
+                    placeholder="Display name..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input
+                    class="form-input"
+                    type="email"
+                    id="email"
+                    placeholder="Email..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="phone-number" class="form-label"
+                    >Phone Number</label
+                >
+                <input
+                    class="form-input"
+                    type="number"
+                    id="phone-number"
+                    placeholder="Phone number..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="password" class="form-label">Password</label>
+                <input
+                    class="form-input"
+                    type="password"
+                    id="password"
+                    placeholder="Password..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="confirm-password" class="form-label"
+                    >Confirm Password</label
+                >
+                <input
+                    class="form-input"
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm Password..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="display name" class="form-label">Gender</label>
+                <label>
+                    <input type="radio" name="gender" value="male" checked />
+                    Male</label
+                >
+                <label>
+                    <input type="radio" name="gender" value="female" />
+                    Female</label
+                >
+                <label>
+                    <input type="radio" name="gender" value="other" />
+                    Other</label
+                >
+            </div>
+            <div class="form-group">
+                <label for="date-of-birth" class="form-label"
+                    >Date of Birth</label
+                >
+                <input
+                    class="form-input"
+                    type="date"
+                    id="date-of-birth"
+                    placeholder="Date of Birth..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="address" class="form-label">Address</label>
+                <input
+                    class="form-input"
+                    type="text"
+                    id="address"
+                    placeholder="Address..."
+                />
+            </div>
+            <div class="form-group">
+                <label for="profile" class="form-label">Profile Picture</label>
+                <label for="profile">
+                    <img
+                        src="./img/avatar-placeholder.png"
+                        alt=""
+                        class="avatar-img"
+                    />
+                </label>
+
+                <input type="file" id="profile" hidden accept="image/*" />
+            </div>
+            <div class="form-group">
+                <div class="form-straight">
+                    <label for="Communication" class="form-label"
+                        >Communication Preferences</label
+                    >
+                    <label>
+                        <input type="checkbox" name="comms" value="" />Subscribe
+                        to Newsletter
+                    </label>
+                    <label>
+                        <input type="checkbox" name="comms" value="" />Receive
+                        Promotional Emails
+                    </label>
+                    <label>
+                        <input type="checkbox" name="comms" value="" />Get
+                        Product Updates
+                    </label>
+                </div>
+                <div class="form-group form-footer">
+                    <button class="btn submit-btn">Register</button>
+                </div>
+            </div>
+        </form>
+    </body>
+</html>
